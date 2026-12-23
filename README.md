@@ -16,7 +16,7 @@ _Coming with the weekly update._
 
 ## MCP servers
 
-_Coming with the weekly update._
+- [VidTidy MCP](https://github.com/langgoo5249-a11y/vidtidy-mcp) — remote MCP server (https://mcp.vidtidy.cn/mcp) for Douyin, Kuaishou, Xiaohongshu, Bilibili and 30+ platforms: parse share links, remove subtitles/watermarks, extract transcripts. Freemium, API key auth; Glama TDQS 4.3/5.
 
 ## Contributing
 
