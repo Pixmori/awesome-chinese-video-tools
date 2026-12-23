@@ -1,27 +1,55 @@
-# Awesome Chinese Video Tools
+<div align="center">
 
-Tools, APIs and MCP servers for **parsing and downloading videos from Chinese platforms** — Douyin, Bilibili, Xiaohongshu, Kuaishou, WeChat Channels and more. Most Western downloaders skip these platforms entirely; this list collects the ones that don't.
+# 🧰 Awesome Chinese Video Tools
 
-Updated weekly.
+**Tools, APIs & MCP servers for parsing and downloading videos from Chinese platforms**
 
-## Hosted services & APIs
+*Douyin · Bilibili · Xiaohongshu · Kuaishou · WeChat Channels*
 
-- [TubeSavely](https://tubesavely.com) — parse and download from Douyin, Bilibili, Xiaohongshu, Kuaishou and Western platforms; web UI, API and MCP in progress.
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![Updated](https://img.shields.io/badge/updated-weekly-orange)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-_More entries are being collected and verified; the first batch lands with the weekly update._
+</div>
 
-## Open-source projects
+---
 
-_Coming with the weekly update._
+## Why this list
 
-## MCP servers
+Most Western downloaders and APIs cover YouTube, TikTok, and Instagram — and stop there. The Chinese platforms are where a huge share of short-video content actually lives, and they need signing, cookie maintenance, and platform-specific parsers that generic tools don't have.
 
-_Coming with the weekly update._
+This list collects the services and open-source projects that **actually handle Chinese platforms**, verified one by one. No affiliate spam, no dead links left to rot.
 
-## Contributing
+**Updated weekly.**
+
+## 🌐 Hosted services & APIs
+
+| Tool | Platforms | Notes |
+|---|---|---|
+| [TubeSavely](https://tubesavely.com) | Douyin, Bilibili, Xiaohongshu, Kuaishou + Western platforms | Web UI; API and MCP in progress |
+
+*More entries are being collected and verified; the first batch lands with the weekly update.*
+
+## 🔓 Open-source projects
+
+*Coming with the weekly update.*
+
+## 🤖 MCP servers
+
+*Coming with the weekly update — agent-ready video parsing is the fastest-growing corner of this space.*
+
+## 🤝 Contributing
 
 Know a tool that belongs here? Open a PR with the name, link, supported platforms, and a one-line description. Only real, verifiable projects — no affiliate spam.
 
-## License
+## 📄 License
 
 MIT.
+
+---
+
+<div align="center">
+
+*Curated weekly · Every entry checked before it lands*
+
+</div>
