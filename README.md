@@ -48,6 +48,7 @@ This list collects the services and open-source projects that **actually handle 
 | [Everything Down](https://github.com/hzwym8912-code/dsh-everything-down) | Kuaishou, Xiaohongshu, Douyin, Bilibili, Weibo + Western platforms | Local downloader with CLI, web panel and MCP tools; Douyin requires login per its README |
 | [Social Media Toolkit](https://github.com/risingjerry/social-media-toolkit) | Douyin, Xiaohongshu, Bilibili, YouTube | Python SDK, CLI and MCP server for metadata, transcripts and media download from public links (alpha) |
 | [MediaVault MCP](https://github.com/Majiturbo/mediavault-mcp) | Douyin, Kuaishou, Xiaohongshu, Bilibili, Weibo + yt-dlp sites | Local stdio MCP server chaining f2 / gallery-dl / yt-dlp, with local transcript and keyframes |
+| [VidTidy MCP](https://github.com/langgoo5249-a11y/vidtidy-mcp) | Douyin, Bilibili, Xiaohongshu, Kuaishou + more | Remote MCP server at https://mcp.vidtidy.cn/mcp; video parsing, subtitle/watermark removal, HD restoration; Freemium |
 
 ## 🤝 Contributing
 
@@ -64,3 +65,4 @@ MIT.
 *Curated weekly · Every entry checked before it lands*
 
 </div>
+| [VidTidy MCP](https://github.com/langgoo5249-a11y/vidtidy-mcp) | Douyin, Bilibili, Xiaohongshu, Kuaishou + more | Remote MCP server at https://mcp.vidtidy.cn/mcp; video parsing, subtitle/watermark removal, HD restoration; Freemium |
