@@ -65,4 +65,3 @@ MIT.
 *Curated weekly · Every entry checked before it lands*
 
 </div>
-| [VidTidy MCP](https://github.com/langgoo5249-a11y/vidtidy-mcp) | Douyin, Bilibili, Xiaohongshu, Kuaishou + more | Remote MCP server at https://mcp.vidtidy.cn/mcp; video parsing, subtitle/watermark removal, HD restoration; Freemium |
