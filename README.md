@@ -26,7 +26,7 @@ This list collects the services and open-source projects that **actually handle 
 
 | Tool | Platforms | Notes |
 |---|---|---|
-| [TubeSavely](https://tubesavely.com) | Douyin, Bilibili, Xiaohongshu, Kuaishou + Western platforms | Web UI; API and MCP in progress |
+| [TubeSavely](https://tubesavely.com) | Douyin, Bilibili, Xiaohongshu, Kuaishou + Western platforms | Web UI and [Android app on APKPure](https://apkpure.com/p/com.xhx.tubesavely); API and MCP in progress |
 | [TikHub](https://github.com/TikHub/TikHub-API-Python-SDK) | Douyin, Xiaohongshu, Bilibili, Kuaishou, WeChat, Weibo + Western platforms | Hosted REST API (API key required) with official Python SDK; also offers MCP integration |
 | [DouParse](https://www.qiaiwan.top) | Douyin, Xiaohongshu, Kuaishou, Bilibili, WeChat Channels, Zhihu + more | Hosted watermark-free link parser with open API and a remote MCP server (per its MCP registry listing) |
 
@@ -48,7 +48,7 @@ This list collects the services and open-source projects that **actually handle 
 | [Everything Down](https://github.com/hzwym8912-code/dsh-everything-down) | Kuaishou, Xiaohongshu, Douyin, Bilibili, Weibo + Western platforms | Local downloader with CLI, web panel and MCP tools; Douyin requires login per its README |
 | [Social Media Toolkit](https://github.com/risingjerry/social-media-toolkit) | Douyin, Xiaohongshu, Bilibili, YouTube | Python SDK, CLI and MCP server for metadata, transcripts and media download from public links (alpha) |
 | [MediaVault MCP](https://github.com/Majiturbo/mediavault-mcp) | Douyin, Kuaishou, Xiaohongshu, Bilibili, Weibo + yt-dlp sites | Local stdio MCP server chaining f2 / gallery-dl / yt-dlp, with local transcript and keyframes |
-| [VidTidy MCP](https://github.com/langgoo5249-a11y/vidtidy-mcp) | Douyin, Bilibili, Xiaohongshu, Kuaishou + more | Remote MCP server at https://mcp.vidtidy.cn/mcp; video parsing, subtitle/watermark removal, HD restoration; Freemium |
+| [VidTidy MCP](https://github.com/langgoo5249-a11y/vidtidy-mcp) | Douyin, Bilibili, Xiaohongshu + more | Remote MCP endpoint `https://mcp.vidtidy.cn/mcp` — video parsing, subtitle/watermark removal, HD restoration; freemium |
 
 ## 🤝 Contributing
 
